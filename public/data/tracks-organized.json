@@ -1,0 +1,254 @@
+[
+  {
+    "id": "track-1",
+    "title": "Next To Me (Movin Dub)",
+    "artist": "Roy Davis Jr., Fred Everything",
+    "album": "Next To Me",
+    "genre": "House",
+    "duration": 383,
+    "audioUrl": "audio/organized/House/Roy_Davis_Jr_Fred_Everything/Next_To_Me_Movin_Dub.flac"
+  },
+  {
+    "id": "track-2",
+    "title": "Waya Waya",
+    "artist": "SoulFreakah Vusi Nhlapho",
+    "album": "The Freakiest",
+    "genre": "Other",
+    "duration": 428,
+    "audioUrl": "audio/organized/Other/SoulFreakah_Vusi_Nhlapho/Waya_Waya.flac"
+  },
+  {
+    "id": "track-3",
+    "title": "Like You Wanna",
+    "artist": "Dan Kye",
+    "album": "Joy, Ease, Lightness",
+    "genre": "Other",
+    "duration": 254,
+    "audioUrl": "audio/organized/Other/Dan_Kye/Like_You_Wanna.flac"
+  },
+  {
+    "id": "track-4",
+    "title": "blessed like that",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 177,
+    "audioUrl": "audio/organized/Other/threetwenty/blessed_like_that.flac"
+  },
+  {
+    "id": "track-5",
+    "title": "Seein You",
+    "artist": "Eli Escobar",
+    "album": "Soulful Deep & Dope (Created by Reel People)",
+    "genre": "House",
+    "duration": 331,
+    "audioUrl": "audio/organized/House/Eli_Escobar/Seein_You.flac"
+  },
+  {
+    "id": "track-6",
+    "title": "Let Me Go",
+    "artist": "Jullian Gomes, Kuniyuki Takahashi, Sio",
+    "album": "Bruno & The Birds",
+    "genre": "Other",
+    "duration": 415,
+    "audioUrl": "audio/organized/Other/Jullian_Gomes_Kuniyuki_Takahashi_Sio/Let_Me_Go.flac"
+  },
+  {
+    "id": "track-7",
+    "title": "Are U Down",
+    "artist": "Jayda G",
+    "album": "Both Of Us / Are U Down",
+    "genre": "Other",
+    "duration": 257,
+    "audioUrl": "audio/organized/Other/Jayda_G/Are_U_Down.flac"
+  },
+  {
+    "id": "track-8",
+    "title": "Girl With The Tattoo",
+    "artist": "Miguel",
+    "album": "Girl With The Tattoo",
+    "genre": "Soul",
+    "duration": 215,
+    "audioUrl": "audio/organized/Soul/Miguel/Girl_With_The_Tattoo.flac"
+  },
+  {
+    "id": "track-9",
+    "title": "Are U Down (remix)",
+    "artist": "Jayda G",
+    "album": "Both Of Us / Are U Down",
+    "genre": "Other",
+    "duration": 240,
+    "audioUrl": "audio/organized/Other/Jayda_G/Are_U_Down_remix.flac"
+  },
+  {
+    "id": "track-10",
+    "title": "redo",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 355,
+    "audioUrl": "audio/organized/Other/threetwenty/redo.flac"
+  },
+  {
+    "id": "track-11",
+    "title": "Momma's Groove (Jimpster's Hip Replacement Mix)",
+    "artist": "Osunlade",
+    "album": "Momma's Groove",
+    "genre": "Other",
+    "duration": 453,
+    "audioUrl": "audio/organized/Other/Osunlade/Mommas_Groove_Jimpsters_Hip_Replacement_Mix.flac"
+  },
+  {
+    "id": "track-12",
+    "title": "Fast Life",
+    "artist": "GEE LEE",
+    "album": "Fast Life",
+    "genre": "Other",
+    "duration": 141,
+    "audioUrl": "audio/organized/Other/GEE_LEE/Fast_Life.flac"
+  },
+  {
+    "id": "track-13",
+    "title": "undo",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 227,
+    "audioUrl": "audio/organized/Other/threetwenty/undo.flac"
+  },
+  {
+    "id": "track-14",
+    "title": "Stay Inside",
+    "artist": "JT Donaldson, Liv.E",
+    "album": "Defected Ibiza 2019",
+    "genre": "Other",
+    "duration": 442,
+    "audioUrl": "audio/organized/Other/JT_Donaldson_LivE/Stay_Inside.flac"
+  },
+  {
+    "id": "track-15",
+    "title": "Next To Me (Moivin Vox)",
+    "artist": "Roy Davis Jr., Fred Everything",
+    "album": "Next To Me",
+    "genre": "House",
+    "duration": 475,
+    "audioUrl": "audio/organized/House/Roy_Davis_Jr_Fred_Everything/Next_To_Me_Moivin_Vox.flac"
+  },
+  {
+    "id": "track-16",
+    "title": "Change",
+    "artist": "Dan Kye",
+    "album": "Joy, Ease, Lightness",
+    "genre": "Other",
+    "duration": 275,
+    "audioUrl": "audio/organized/Other/Dan_Kye/Change.flac"
+  },
+  {
+    "id": "track-17",
+    "title": "$payforhaiti",
+    "artist": "KAYTRANADA",
+    "album": "Intimidated",
+    "genre": "Soul",
+    "duration": 183,
+    "audioUrl": "audio/organized/Soul/KAYTRANADA/payforhaiti.flac"
+  },
+  {
+    "id": "track-18",
+    "title": "Focus (SE edit)",
+    "artist": "Dan Kye",
+    "album": "Small Moments",
+    "genre": "Other",
+    "duration": 279,
+    "audioUrl": "audio/organized/Other/Dan_Kye/Focus_SE_edit.flac"
+  },
+  {
+    "id": "track-19",
+    "title": "iigo",
+    "artist": "Dan Kye",
+    "album": "Joy, Ease, Lightness",
+    "genre": "Other",
+    "duration": 272,
+    "audioUrl": "audio/organized/Other/Dan_Kye/iigo.flac"
+  },
+  {
+    "id": "track-20",
+    "title": "Tolle",
+    "artist": "Dan Kye",
+    "album": "Joy, Ease, Lightness",
+    "genre": "Other",
+    "duration": 306,
+    "audioUrl": "audio/organized/Other/Dan_Kye/Tolle.flac"
+  },
+  {
+    "id": "track-21",
+    "title": "Momma's Groove (original mix)",
+    "artist": "Osunlade",
+    "album": "House Masters",
+    "genre": "House",
+    "duration": 461,
+    "audioUrl": "audio/organized/House/Osunlade/Mommas_Groove_original_mix.flac"
+  },
+  {
+    "id": "track-22",
+    "title": "Feel Me (Twisted Dub)",
+    "artist": "Isaac Carter & Callum Asa",
+    "album": "Feel Me (Twisted Dub)",
+    "genre": "Other",
+    "duration": 376,
+    "audioUrl": "audio/organized/Other/Isaac_Carter_Callum_Asa/Feel_Me_Twisted_Dub.flac"
+  },
+  {
+    "id": "track-23",
+    "title": "Let Me Grow",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 215,
+    "audioUrl": "audio/organized/Other/threetwenty/Let_Me_Grow.flac"
+  },
+  {
+    "id": "track-24",
+    "title": "Feel Me",
+    "artist": "Isaac Carter, Callum Asa",
+    "album": "Singles #1 - week 43 (2025)",
+    "genre": "House",
+    "duration": 207,
+    "audioUrl": "audio/organized/House/Isaac_Carter_Callum_Asa/Feel_Me.flac"
+  },
+  {
+    "id": "track-25",
+    "title": "say it",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 258,
+    "audioUrl": "audio/organized/Other/threetwenty/say_it.flac"
+  },
+  {
+    "id": "track-26",
+    "title": "Would You",
+    "artist": "EMIL, Kehina",
+    "album": "Would You",
+    "genre": "Other",
+    "duration": 192,
+    "audioUrl": "audio/organized/Other/EMIL_Kehina/Would_You.flac"
+  },
+  {
+    "id": "track-27",
+    "title": "the light (i need you)",
+    "artist": "threetwenty",
+    "album": "separate from the noise",
+    "genre": "Other",
+    "duration": 217,
+    "audioUrl": "audio/organized/Other/threetwenty/the_light_i_need_you.flac"
+  },
+  {
+    "id": "track-28",
+    "title": "Lyk U Use 2",
+    "artist": "Moodymann",
+    "album": "Moodymann",
+    "genre": "Electronic",
+    "duration": 343,
+    "audioUrl": "audio/organized/Electronic/Moodymann/Lyk_U_Use_2.flac"
+  }
+]

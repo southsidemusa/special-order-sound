@@ -1,0 +1,26 @@
+{
+  "socials": [
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/specialorder",
+      "label": "@specialorder"
+    },
+    {
+      "platform": "Twitter",
+      "url": "https://twitter.com/specialorder",
+      "label": "@specialorder"
+    },
+    {
+      "platform": "Spotify",
+      "url": "https://open.spotify.com/user/specialorder",
+      "label": "Special Order"
+    }
+  ],
+  "ecosystem": [
+    {
+      "title": "Related Project",
+      "url": "https://example.com",
+      "description": "Explore more curated music experiences"
+    }
+  ]
+}

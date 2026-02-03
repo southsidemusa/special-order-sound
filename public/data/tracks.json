@@ -1,0 +1,42 @@
+[
+  {
+    "id": "untitled",
+    "title": "Untitled (How Does It Feel)",
+    "artistId": "dangelo",
+    "genreId": "neo-soul",
+    "album": "Voodoo",
+    "previewUrl": "/audio/previews/untitled.mp3",
+    "spotifyUrl": "https://open.spotify.com/track/7FqHuAvJYvXfnnXmBRpXKK",
+    "appleMusicUrl": "https://music.apple.com/us/album/untitled-how-does-it-feel/1440875830?i=1440876148"
+  },
+  {
+    "id": "devils-pie",
+    "title": "Devil's Pie",
+    "artistId": "dangelo",
+    "genreId": "neo-soul",
+    "album": "Voodoo",
+    "previewUrl": "/audio/previews/devils-pie.mp3",
+    "spotifyUrl": "https://open.spotify.com/track/0NWZnukeyK8KGo3xSvqp7b",
+    "appleMusicUrl": "https://music.apple.com/us/album/devils-pie/1440875830?i=1440875834"
+  },
+  {
+    "id": "virtual-insanity",
+    "title": "Virtual Insanity",
+    "artistId": "jamiroquai",
+    "genreId": "funk",
+    "album": "Travelling Without Moving",
+    "previewUrl": "/audio/previews/virtual-insanity.mp3",
+    "spotifyUrl": "https://open.spotify.com/track/3Gq7RHvxXJqWyMHBpgKYzs",
+    "appleMusicUrl": "https://music.apple.com/us/album/virtual-insanity/1440820035?i=1440820050"
+  },
+  {
+    "id": "cosmic-girl",
+    "title": "Cosmic Girl",
+    "artistId": "jamiroquai",
+    "genreId": "acid-jazz",
+    "album": "Travelling Without Moving",
+    "previewUrl": "/audio/previews/cosmic-girl.mp3",
+    "spotifyUrl": "https://open.spotify.com/track/5LPsKSd1ZmBbNVrjI1qGTw",
+    "appleMusicUrl": "https://music.apple.com/us/album/cosmic-girl/1440820035?i=1440820041"
+  }
+]

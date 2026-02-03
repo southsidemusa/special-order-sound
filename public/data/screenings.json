@@ -1,0 +1,23 @@
+[
+  {
+    "id": "current",
+    "title": "Welcome to Special Order Sound",
+    "videoUrl": "/video/screening.mp4",
+    "description": "Welcome to our music collection featuring D'Angelo and Jamiroquai. Explore the intersection of neo-soul, funk, and acid jazz through an interactive experience.",
+    "active": true
+  },
+  {
+    "id": "voodoo-review",
+    "title": "Voodoo Album Review",
+    "videoUrl": "/video/voodoo.mp4",
+    "description": "D'Angelo's Voodoo is a masterpiece of neo-soul. Released in 2000, it revolutionized the genre with its organic production and raw emotional depth.",
+    "active": false
+  },
+  {
+    "id": "jamiroquai-vibes",
+    "title": "Jamiroquai's Funky Vibes",
+    "videoUrl": "/video/jamiroquai.mp4",
+    "description": "Virtual Insanity remains one of the greatest funk tracks ever made. Jamiroquai's blend of acid jazz and funk continues to influence artists today.",
+    "active": false
+  }
+]

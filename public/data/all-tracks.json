@@ -1,0 +1,704 @@
+[
+  {
+    "id": "track-1",
+    "slug": "change",
+    "title": "Change",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/01 - Change.flac",
+    "duration": null
+  },
+  {
+    "id": "track-2",
+    "slug": "momma-s-groove-original",
+    "title": "Momma's Groove (Original)",
+    "artist": "Unknown Artist",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/01-05 Momma's Groove (Original).flac",
+    "duration": null
+  },
+  {
+    "id": "track-3",
+    "slug": "next-to-me-movin-dub",
+    "title": "Next To Me (Movin Dub)",
+    "artist": "Roy Davis Jr., Fred Everything",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/01. Roy Davis Jr., Fred Everything - Next To Me (Movin Dub).flac",
+    "duration": null
+  },
+  {
+    "id": "track-4",
+    "slug": "hopeless-jt-donaldson-remix-mixed",
+    "title": "Hopeless (JT Donaldson Remix [Mixed])",
+    "artist": "Unknown Artist",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/011 - Hopeless (JT Donaldson Remix [Mixed]).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-5",
+    "slug": "are-u-down",
+    "title": "Are U Down",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02 - Are U Down.flac",
+    "duration": null
+  },
+  {
+    "id": "track-6",
+    "slug": "girl-with-the-tattoo-wakyin-remix",
+    "title": "Girl With The Tattoo [Wakyin Remix]",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02 - Girl With The Tattoo [Wakyin Remix].flac",
+    "duration": null
+  },
+  {
+    "id": "track-7",
+    "slug": "like-you-wanna",
+    "title": "Like You Wanna",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02 - Like You Wanna.flac",
+    "duration": null
+  },
+  {
+    "id": "track-8",
+    "slug": "olivia-mao-remix",
+    "title": "Olivia (MAO Remix)",
+    "artist": "Maribou State",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02 - Maribou State - Olivia (MAO Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-9",
+    "slug": "waya-waya",
+    "title": "Waya Waya",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02 - Waya Waya.flac",
+    "duration": null
+  },
+  {
+    "id": "track-10",
+    "slug": "seein-you",
+    "title": "Seein' You",
+    "artist": "Eli Escobar",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02. Eli Escobar - Seein' You.flac",
+    "duration": null
+  },
+  {
+    "id": "track-11",
+    "slug": "hopeless-jt-donaldson-remix",
+    "title": "Hopeless (JT Donaldson Remix)",
+    "artist": "Unknown Artist",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/025 - Hopeless (JT Donaldson Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-12",
+    "slug": "roy-davis-jr-fred-everything-next-to-me-moivin-vox",
+    "title": "_Roy_Davis_Jr_,_Fred_Everything_Next_To_Me_Moivin_Vox",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/02_Roy_Davis_Jr_,_Fred_Everything_Next_To_Me_Moivin_Vox.flac",
+    "duration": null
+  },
+  {
+    "id": "track-13",
+    "slug": "tolle",
+    "title": "Tolle",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/03 - Tolle.flac",
+    "duration": null
+  },
+  {
+    "id": "track-14",
+    "slug": "are-u-down-remix",
+    "title": "Are U Down (Remix)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/04 - Are U Down (Remix).flac",
+    "duration": null
+  },
+  {
+    "id": "track-15",
+    "slug": "iigo",
+    "title": "iigo",
+    "artist": "Dan Kye",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/04 - Dan Kye - iigo.flac",
+    "duration": null
+  },
+  {
+    "id": "track-16",
+    "slug": "d-general-say-yeah-ft-artwork-sounds-groovy-mix",
+    "title": "d.general-say_yeah_(ft_artwork_sounds)_(groovy_mix)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/04-d.general-say_yeah_(ft_artwork_sounds)_(groovy_mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-17",
+    "slug": "i-m-not-gonna-let-you-extended-version",
+    "title": "I\u2019m Not Gonna Let You (Extended Version)",
+    "artist": "Colonel Abrams",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/05 - Colonel Abrams - I\u2019m Not Gonna Let You (Extended Version).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-18",
+    "slug": "rhythm-of-auld",
+    "title": "Rhythm of Auld",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/05 - Rhythm of Auld.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-19",
+    "slug": "jt-donaldson-jack-is-back-0d699ef3",
+    "title": "Jt Donaldson--Jack Is Back-0d699ef3",
+    "artist": "Unknown Artist",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/05-Jt Donaldson--Jack Is Back-0d699ef3.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-20",
+    "slug": "focus-se-edit",
+    "title": "Focus (SE Edit)",
+    "artist": "Dan Kye",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/06 - Dan Kye - Focus (SE Edit).flac",
+    "duration": null
+  },
+  {
+    "id": "track-21",
+    "slug": "let-me-go",
+    "title": "Let Me Go",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/06 - Let Me Go.flac",
+    "duration": null
+  },
+  {
+    "id": "track-22",
+    "slug": "lyk-u-use-2",
+    "title": "Lyk U Use 2",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/06 - Lyk U Use 2.flac",
+    "duration": null
+  },
+  {
+    "id": "track-23",
+    "slug": "love-me",
+    "title": "Love Me",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/06 Love Me.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-24",
+    "slug": "tell-me",
+    "title": "tell me",
+    "artist": "Thabang Phaleng, Trust SA & TimAdeep",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/06. Thabang Phaleng, Trust SA & TimAdeep - tell me.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-25",
+    "slug": "jt-donaldson-get-it-together-3166ddf1",
+    "title": "Jt Donaldson--Get It Together-3166ddf1",
+    "artist": "Unknown Artist",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/07-Jt Donaldson--Get It Together-3166ddf1.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-26",
+    "slug": "love-within",
+    "title": "Love Within",
+    "artist": "James Tillman",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/11. James Tillman - Love Within.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-27",
+    "slug": "momma-s-groove-jimpster-s-hip-replacement-mix",
+    "title": "Momma's Groove (Jimpster's Hip Replacement Mix)",
+    "artist": "Osunlade",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/15 - Osunlade - Momma's Groove (Jimpster's Hip Replacement Mix).flac",
+    "duration": null
+  },
+  {
+    "id": "track-28",
+    "slug": "stay-inside-feat-liv-e-extended-remix",
+    "title": "Stay Inside (feat. Liv.e) (Extended Remix)",
+    "artist": "JT Donaldson, Liv.E",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/16. JT Donaldson, Liv.E - Stay Inside (feat. Liv.e) (Extended Remix).flac",
+    "duration": null
+  },
+  {
+    "id": "track-29",
+    "slug": "i-can-t-kick-this-feeling-when-it-hits",
+    "title": "I Can't Kick This Feeling When It Hits",
+    "artist": "Moodymann",
+    "genreId": "funk",
+    "previewUrl": "/audio/previews/17 - Moodymann - I Can't Kick This Feeling When It Hits.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-30",
+    "slug": "earth-over-us",
+    "title": "Earth Over Us",
+    "artist": "Tea White",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/39 - Tea White - Earth Over Us.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-31",
+    "slug": "1000-seconds-jullian-gomes-perspective",
+    "title": "1000 Seconds - Jullian Gomes Perspective",
+    "artist": "Blackwhole, Jullian Gomes",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/52 - Blackwhole, Jullian Gomes - 1000 Seconds - Jullian Gomes Perspective.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-32",
+    "slug": "your-love-feat-mzizi",
+    "title": "Your Love (feat Mzizi)",
+    "artist": "Artwork Sounds,SoulFreakah,Mzizi",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/Artwork Sounds,SoulFreakah,Mzizi - Your Love (feat Mzizi).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-33",
+    "slug": "time-is-now",
+    "title": "Time Is Now",
+    "artist": "Artwork Sounds,V.Underground,NutownSoul",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/Artwork Sounds,V.Underground,NutownSoul - Time Is Now.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-34",
+    "slug": "artwork-sounds-ft-kaylow-house-victimz-there-you-a",
+    "title": "Artwork-Sounds-ft-Kaylow-House-Victimz-There-You-Are-Again",
+    "artist": "Unknown Artist",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/Artwork-Sounds-ft-Kaylow-House-Victimz-There-You-Are-Again.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-35",
+    "slug": "artwork-sounds-cocosa-nhlitiyo-ft-dj-stokie-jay-sa",
+    "title": "Artwork_Sounds_CocoSA_-_Nhlitiyo_ft_DJ_Stokie_Jay_Sax_Brandon_Dhludhlu_Omit_ST-zamusic.org-",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Artwork_Sounds_CocoSA_-_Nhlitiyo_ft_DJ_Stokie_Jay_Sax_Brandon_Dhludhlu_Omit_ST-zamusic.org-.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-36",
+    "slug": "nutty-nys",
+    "title": "Nutty Nys",
+    "artist": "Ascend",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Ascend - Nutty Nys.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-37",
+    "slug": "i-get-down-atjazz-record-company",
+    "title": "I Get Down - (Atjazz Record Company)",
+    "artist": "At One",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/At One - I Get Down - (Atjazz Record Company).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-38",
+    "slug": "don-esquire-atjazz-record-company",
+    "title": "Don Esquire [Atjazz Record Company]",
+    "artist": "Atjazz, Jullian Gomes",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/Atjazz, Jullian Gomes - Don Esquire [Atjazz Record Company].mp3",
+    "duration": null
+  },
+  {
+    "id": "track-39",
+    "slug": "don-esquire",
+    "title": "Don Esquire",
+    "artist": "Atjazz, Jullian Gomes",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/Atjazz, Jullian Gomes - Don Esquire.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-40",
+    "slug": "better-days",
+    "title": "Better Days",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Better Days.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-41",
+    "slug": "mana-s-dub",
+    "title": "Mana\u2019s Dub",
+    "artist": "Can\u2019t Blame A Soul",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/Can\u2019t Blame A Soul - Mana\u2019s Dub.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-42",
+    "slug": "nutty-nys-remix",
+    "title": "Nutty Nys Remix",
+    "artist": "Cardiac Invasion",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Cardiac Invasion - Nutty Nys Remix.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-43",
+    "slug": "closer-the-retake",
+    "title": "Closer (The Retake)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Closer (The Retake).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-44",
+    "slug": "horns-in-the-sun-china-charmeleon-the-animal-remix",
+    "title": "Horns In The Sun (China Charmeleon The Animal Remix)",
+    "artist": "DJ Kent ft. Mo-T",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/DJ Kent ft. Mo-T - Horns In The Sun (China Charmeleon The Animal Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-45",
+    "slug": "horns-in-the-sun-nocturnal-mix",
+    "title": "Horns In The Sun (Nocturnal Mix)",
+    "artist": "DJ Kent ft. Mo-T",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/DJ Kent ft. Mo-T - Horns In The Sun (Nocturnal Mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-46",
+    "slug": "horns-in-the-sun-thakzin-remix",
+    "title": "Horns In The Sun (Thakzin Remix)",
+    "artist": "DJ Kent ft. Mo-T, Brenden Praise & Mo\u0308rda",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/DJ Kent ft. Mo-T, Brenden Praise & Mo\u0308rda - Horns In The Sun (Thakzin Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-47",
+    "slug": "equilibrium",
+    "title": "EQUILIBRIUM",
+    "artist": "Darius x Wayne Snow",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Darius x Wayne Snow - EQUILIBRIUM.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-48",
+    "slug": "eli-escobar-up-all-night-04-seein-you",
+    "title": "Eli Escobar_Up All Night_04_Seein You",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Eli Escobar_Up All Night_04_Seein You.flac",
+    "duration": null
+  },
+  {
+    "id": "track-49",
+    "slug": "brotherman-pt-2-dub",
+    "title": "Brotherman Pt. 2 (Dub)",
+    "artist": "Envee",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Envee - Brotherman Pt. 2 (Dub).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-50",
+    "slug": "brotherman-pt-1-original-mix",
+    "title": "Brotherman Pt.1 (Original Mix)",
+    "artist": "Envee",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Envee - Brotherman Pt.1 (Original Mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-51",
+    "slug": "brotherman-pt-2-dub",
+    "title": "Brotherman Pt.2 (Dub)",
+    "artist": "Envee",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Envee - Brotherman Pt.2 (Dub).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-52",
+    "slug": "fast-life",
+    "title": "Fast Life",
+    "artist": "GEE LEE",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/GEE LEE - Fast Life.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-53",
+    "slug": "fast-life",
+    "title": "Fast Life",
+    "artist": "Gee Lee, India Shan",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Gee Lee, India Shan - Fast Life.flac",
+    "duration": null
+  },
+  {
+    "id": "track-54",
+    "slug": "gifted-people-kaytronik-s-gifted-black-remix",
+    "title": "Gifted People (Kaytronik's Gifted & Black Remix)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Gifted People (Kaytronik's Gifted & Black Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-55",
+    "slug": "atjazz-galaxy-aart-remix",
+    "title": "Atjazz Galaxy Aart Remix",
+    "artist": "Glory",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/Glory - Atjazz Galaxy Aart Remix.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-56",
+    "slug": "homies-feat-henry-wu",
+    "title": "Homies (feat. Henry Wu)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Homies (feat. Henry Wu).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-57",
+    "slug": "feel-me-twisted-dub",
+    "title": "Feel Me (Twisted Dub)",
+    "artist": "Isaac Carter & Callum Asa",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Isaac Carter & Callum Asa - Feel Me (Twisted Dub).flac",
+    "duration": null
+  },
+  {
+    "id": "track-58",
+    "slug": "feel-me-2025",
+    "title": "Feel Me (2025)",
+    "artist": "Isaac Carter, Callum Asa",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Isaac Carter, Callum Asa - Feel Me (2025).flac",
+    "duration": null
+  },
+  {
+    "id": "track-59",
+    "slug": "that-night-wahoo-mix",
+    "title": "That night (Wahoo mix)",
+    "artist": "Jazzanova ft. Vikter Duplaix",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/Jazzanova ft. Vikter Duplaix - That night (Wahoo mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-60",
+    "slug": "thinking-about-your-body-louie-vega-mixes-louie-ve",
+    "title": "Thinking About Your Body (Louie Vega Mixes) (Louie Vega Dance Ritual Mix)",
+    "artist": "Josh Milan, Louie Vega",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Josh Milan, Louie Vega - Thinking About Your Body (Louie Vega Mixes) (Louie Vega Dance Ritual Mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-61",
+    "slug": "intimidated-03-payforhaiti",
+    "title": "Intimidated - 03 - $payforhaiti",
+    "artist": "KAYTRANADA",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/KAYTRANADA - Intimidated - 03 - $payforhaiti.flac",
+    "duration": null
+  },
+  {
+    "id": "track-62",
+    "slug": "9th-wonder-atjazz-record-company",
+    "title": "9th Wonder - (Atjazz Record Company)",
+    "artist": "LaTique, Buddynice",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/LaTique, Buddynice - 9th Wonder - (Atjazz Record Company).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-63",
+    "slug": "intentions-jt-donaldson-dub",
+    "title": "Intentions (JT Donaldson Dub)",
+    "artist": "Max Sinal, KingCrowney, Liv East, JT Donaldson",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/Max Sinal, KingCrowney, Liv East, JT Donaldson - Intentions (JT Donaldson Dub).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-64",
+    "slug": "intentions-jt-donaldson-remix",
+    "title": "Intentions (JT Donaldson Remix)",
+    "artist": "Max Sinal, KingCrowney, Liv East, JT Donaldson",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/Max Sinal, KingCrowney, Liv East, JT Donaldson - Intentions (JT Donaldson Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-65",
+    "slug": "dionne",
+    "title": "Dionne",
+    "artist": "Osunlade",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Osunlade - Dionne.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-66",
+    "slug": "dan-kye-remix",
+    "title": "Dan Kye Remix",
+    "artist": "Queen",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Queen - Dan Kye Remix.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-67",
+    "slug": "say-yes-feat-rona-ray-jimpster-extended-remix",
+    "title": "Say Yes Feat. Rona Ray (Jimpster Extended Remix)",
+    "artist": "Rona Ray, Beatsbyhand",
+    "genreId": "jazz",
+    "previewUrl": "/audio/previews/Rona Ray, Beatsbyhand - Say Yes Feat. Rona Ray (Jimpster Extended Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-68",
+    "slug": "sir-lsg-ayanda-jiya-the-bless-sandcastle-sir-lsg-t",
+    "title": "Sir LSG, Ayanda Jiya & The Bless -- Sandcastle (Sir LSG & The Bless Dubstrumental)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Sir LSG, Ayanda Jiya & The Bless -- Sandcastle (Sir LSG & The Bless Dubstrumental).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-69",
+    "slug": "sir-lsg-main-mix",
+    "title": "Sir LSG Main Mix",
+    "artist": "Sir LSG,Ayanda Jiya-Sandcastle",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Sir LSG,Ayanda Jiya-Sandcastle - Sir LSG Main Mix.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-70",
+    "slug": "waya-waya-main-mix",
+    "title": "Waya Waya (Main Mix)",
+    "artist": "Soulfreakah, Vusi Nhlapho",
+    "genreId": "soul",
+    "previewUrl": "/audio/previews/Soulfreakah, Vusi Nhlapho - Waya Waya (Main Mix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-71",
+    "slug": "black-coffee-original-mix-124",
+    "title": "Black Coffee (Original Mix) 124",
+    "artist": "Superman",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Superman - Black Coffee (Original Mix) 124.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-72",
+    "slug": "street-beat-sebb-junior-extended-remix",
+    "title": "Street Beat (Sebb Junior Extended Remix)",
+    "artist": "T.Markakis",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/T.Markakis - Street Beat (Sebb Junior Extended Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-73",
+    "slug": "the-promise",
+    "title": "The Promise",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/The Promise.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-74",
+    "slug": "k-g-sunset-remix",
+    "title": "K.G Sunset Remix",
+    "artist": "Thoughts",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Thoughts - K.G Sunset Remix.mp3",
+    "duration": null
+  },
+  {
+    "id": "track-75",
+    "slug": "over-me-feat-amy-lyon-detroit-swindle-rework",
+    "title": "Over Me Feat. Amy Lyon (Detroit Swindle Rework)",
+    "artist": "Zoo Look",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/Zoo Look - Over Me Feat. Amy Lyon (Detroit Swindle Rework).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-76",
+    "slug": "giano-wjsd-fred-everything-jt-donaldson-remix",
+    "title": "Giano - WJSD (Fred Everything & JT Donaldson Remix)",
+    "artist": "dm127",
+    "genreId": "house",
+    "previewUrl": "/audio/previews/dm127 - Giano - WJSD (Fred Everything & JT Donaldson Remix).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-77",
+    "slug": "flex-fm-freddit",
+    "title": "flex fm (freddit)",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/flex fm (freddit).mp3",
+    "duration": null
+  },
+  {
+    "id": "track-78",
+    "slug": "flight-fm",
+    "title": "flight fm",
+    "artist": "Unknown Artist",
+    "genreId": "electronic",
+    "previewUrl": "/audio/previews/flight fm.mp3",
+    "duration": null
+  }
+]

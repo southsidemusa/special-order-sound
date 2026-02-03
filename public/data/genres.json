@@ -1,0 +1,26 @@
+[
+  {
+    "id": "soul",
+    "name": "Soul",
+    "color": "#ff6b6b",
+    "ambientPreview": "/audio/ambient/soul.mp3"
+  },
+  {
+    "id": "neo-soul",
+    "name": "Neo-Soul",
+    "color": "#c92a2a",
+    "ambientPreview": "/audio/ambient/neo-soul.mp3"
+  },
+  {
+    "id": "funk",
+    "name": "Funk",
+    "color": "#ffd43b",
+    "ambientPreview": "/audio/ambient/funk.mp3"
+  },
+  {
+    "id": "acid-jazz",
+    "name": "Acid Jazz",
+    "color": "#fab005",
+    "ambientPreview": "/audio/ambient/acid-jazz.mp3"
+  }
+]

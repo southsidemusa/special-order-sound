@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# audio files (too large for git - host separately)
+/public/audio/
+
+# vanilla js source (ported to Next.js)
+/vanilla-js/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

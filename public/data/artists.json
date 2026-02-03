@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dangelo",
+    "name": "D'Angelo",
+    "genreIds": ["neo-soul", "soul"]
+  },
+  {
+    "id": "jamiroquai",
+    "name": "Jamiroquai",
+    "genreIds": ["funk", "acid-jazz"]
+  }
+]
